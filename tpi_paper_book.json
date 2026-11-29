@@ -1225,6 +1225,13 @@
       "btc_hodl": 7414.53,
       "dd_pct": -21.78,
       "regime": "Bearish"
+    },
+    {
+      "timestamp": "2026-11-29 16:58",
+      "equity": 8102.41,
+      "btc_hodl": 7485.8,
+      "dd_pct": -21.4,
+      "regime": "Bearish"
     }
   ]
 }
